@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ARMITECH | Professional Electrical Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;}
+html{scroll-behavior:smooth;}
+
+body{
+  color:#fff;
+  background:linear-gradient(135deg,#0d47a1,#c62828,#2e7d32,#ad1457);
+  background-size:400% 400%;
+  animation:bgAnim 16s ease infinite;
+}
+@keyframes bgAnim{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(0,0,0,0.85);
+  border-bottom:4px solid #fbc02d;
+  padding:18px;
+  text-align:center;
+}
+header h1{font-size:30px;letter-spacing:2px;}
+header p{color:#fbc02d;font-size:14px;margin-top:4px;}
+
+nav{margin-top:10px;}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin:0 10px;
+  font-weight:600;
+  transition:0.3s;
+}
+nav a:hover{color:#fbc02d;}
+
+section{
+  max-width:1200px;
+  margin:70px auto;
+  padding:60px 30px;
+  background:rgba(255,255,255,0.12);
+  border-radius:20px;
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+section.show{opacity:1;transform:translateY(0);}
+section h2{text-align:center;color:#fbc02d;margin-bottom:30px;font-size:28px;}
+
+.hero{
+  min-height:85vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.hero h2{font-size:36px;}
+.hero p{max-width:850px;margin:20px 0;line-height:1.8;}
+.hero .btns a{
+  display:inline-block;
+  margin:10px;
+  padding:14px 26px;
+  background:#fbc02d;
+  color:#000;
+  border-radius:30px;
+  font-weight:700;
+  text-decoration:none;
+  transition:0.3s;
+}
+.hero .btns a:hover{background:#fff59d;}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:24px;
+}
+.card{
+  background:rgba(0,0,0,0.65);
+  padding:26px;
+  border-radius:16px;
+  transition:0.4s;
+}
+.card:hover{
+  transform:translateY(-8px);
+  background:rgba(0,0,0,0.85);
+}
+
+footer{
+  background:#000;
+  text-align:center;
+  padding:20px;
+  border-top:3px solid #fbc02d;
+  font-size:14px;
+}
+
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:58px;
+  height:58px;
+  background:#25D366;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:26px;
+  color:white;
+  text-decoration:none;
+  box-shadow:0 0 15px rgba(0,0,0,0.7);
+}
+
+@media(max-width:600px){
+  header h1{font-size:22px;}
+  .hero h2{font-size:26px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ARMITECH</h1>
+  <p>Professional Electrical Services – Vadodara</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#safety">Safety & Quality</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#help">Help Desk</a>
+  </nav>
+</header>
+
+<section id="home" class="hero show">
+  <h2>Reliable & Professional Electrical Solutions</h2>
+  <p>
+    ARMITECH provides trusted industrial and commercial electrical services
+    in Manjusar, Vadodara with complete safety and quality assurance.
+  </p>
+  <div class="btns">
+    <a href="https://wa.me/919336178418">Contact on WhatsApp</a>
+    <a href="#services">View Services</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p style="line-height:1.8;">
+    ARMITECH is a professional electrical service provider working in the
+    industrial area of Manjusar, Vadodara, Gujarat.
+    <br><br>
+    <b>Technician:</b> Rinku Kotarya<br>
+    <b>Profession:</b> Electrician (Industrial & Commercial)<br>
+    <b>Mobile:</b> 9336178418<br>
+    <b>Currently Working At:</b> Manjusar, Vadodara, Gujarat<br>
+    <b>Native Place:</b> Panduwa Bara, Prayagraj
+  </p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">Industrial Electrical Installation</div>
+    <div class="card">Factory Wiring & Maintenance</div>
+    <div class="card">Panel Installation & Repair</div>
+    <div class="card">Machine Electrical Work</div>
+    <div class="card">Cable Laying & Termination</div>
+    <div class="card">Troubleshooting & Maintenance</div>
+    <div class="card">Electrical Safety Inspection</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects & Work Experience</h2>
+  <div class="grid">
+    <div class="card">Industrial electrical work – Manjusar</div>
+    <div class="card">Factory maintenance & breakdown handling</div>
+    <div class="card">Panel & machine wiring projects</div>
+  </div>
+</section>
+
+<section id="safety">
+  <h2>Safety & Quality</h2>
+  <div class="grid">
+    <div class="card">Strict electrical safety standards</div>
+    <div class="card">Proper tools & PPE usage</div>
+    <div class="card">Safety-first working culture</div>
+    <div class="card">Industrial & government compliance</div>
+  </div>
+</section>
+
+<section id="why">
+  <h2>Why Choose ARMITECH</h2>
+  <div class="grid">
+    <div class="card">Experienced Industrial Electrician</div>
+    <div class="card">Reliable & Timely Service</div>
+    <div class="card">Strong Safety Focus</div>
+    <div class="card">Customer Satisfaction</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="grid">
+    <div class="card">Factory Electrical Work</div>
+    <div class="card">Control Panels</div>
+    <div class="card">Cable & Wiring</div>
+    <div class="card">Maintenance Work</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Information</h2>
+  <p style="line-height:1.9;">
+    <b>Name:</b> Rinku Kotarya<br>
+    <b>Company:</b> Armitech<br>
+    <b>Profession:</b> Electrician<br>
+    <b>Contact No:</b> 9336178418<br>
+    <b>Working Location:</b> Manjusar, Vadodara, Gujarat<br>
+    <b>Native Place:</b> Panduwa Bara, Prayagraj
+  </p>
+</section>
+
+<section id="help">
+  <h2>Help Desk / FAQ</h2>
+  <p><b>Q:</b> Emergency electrical support available?<br>
+     <b>A:</b> Yes, call or WhatsApp on 9336178418.</p>
+</section>
+
+<footer>
+  © Armitech Electrical Services | Vadodara, Gujarat<br>
+  All work performed as per industrial safety standards.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919336178418">💬</a>
+
+<script>
+console.log("ARMITECH Electrical Website Loaded Successfully");
+const sections=document.querySelectorAll("section");
+window.addEventListener("scroll",()=>{
+  sections.forEach(sec=>{
+    if(sec.getBoundingClientRect().top<window.innerHeight-120){
+      sec.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
